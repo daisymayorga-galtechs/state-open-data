@@ -52,6 +52,7 @@ To prevent double-counting and extract meaningful aggregates, this analysis dist
   4. *Accommodation & Food Services (`72`):* 17,271 jobs.
   5. *Construction (`23`):* 10,599 jobs.
 * **The Industrial Supply Chain Core:** Combining **Manufacturing (`31-33`)**, **Transportation & Warehousing (`48-49`)**, and **B2B Wholesale Trade (`42`)** accounts for **34,935 jobs** across 1,597 facilities—more than 1 in every 5 private-sector jobs in the county.
+* **The Visible Tech Sector Is Small but Well Paid:** Computer Systems Design and Related Services (`5415`) accounts for just **269 private jobs across 68 establishments**, with an average weekly wage of **$1,971**, about **1.6 times** the county average of $1,265 (all ownership). Most local tech work happens inside non-tech employers, which industry data cannot see. The companion [OEWS occupation analysis](https://github.com/daisymayorga-galtechs/Occupational-Employment-and-Wage-Statistics) finds about 2,100 tech jobs across all employers, with a median wage 1.9 times the regional median.
 
 ---
 
